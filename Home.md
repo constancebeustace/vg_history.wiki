@@ -68,5 +68,7 @@ With Moore's Law in full stride, CPUs and media entered critical eras of practic
 
 In home computers, classic genre-defining games appeared. Lode Runner. Wizardry. Ultima. Castle Wolfenstein (non-3d). Zork. Archon. Ancient Art of War. Skyfox. Bards Tale. Elite. F-15 Strike Eagle. Oregon Trail. Reach for the Stars. Karateka. Kings Quest. Conan: Hall of Volta.
 
-In consoles, the Sega Master System produced Phantasy Star, Shinobi, Golden Axe Warrior, Alex Kidd, Sonic the Hedgehog. The NES, wow, it produced: Legend of Zelda, Metroid, Castlevania, Contra, Final Fantasy, MegaMan, Tecmo Super Bowl, River City Ransom, Ninja Gaiden, Dragon Warrior, Tetris, Mike Tyson Punch-out, Crystalis, Rygar ... dozens of other well-made games. Notably, arcade ports like Contra were adapted and arguably improved. 
+In consoles, the Sega Master System produced Phantasy Star, Shinobi, Golden Axe Warrior, Alex Kidd, Sonic the Hedgehog. The NES, wow, it produced: Legend of Zelda, Metroid, Castlevania, Contra, Final Fantasy, MegaMan, Tecmo Super Bowl, River City Ransom, Ninja Gaiden, Dragon Warrior, Tetris, Mike Tyson Punch-out, Crystalis, Rygar ... dozens of other well-made games worth playing to this day. Notably, arcade ports like Contra were adapted and arguably improved. 
+
+Arcades produced Donkey Kong, Scramble, Defender, Joust, Pole Position, Marble Madness, Dragon's Lair, Gauntlet, Gradius, Space Harrier, Bubble Bobble, Frogger, Galaga, Burgertime, Paperboy, Robotron 2084, Ms Pac-Man, and dozens of other "classics".
 
